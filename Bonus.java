@@ -1,0 +1,5 @@
+
+
+interface Bonus {
+    double calculateBonus();
+}
